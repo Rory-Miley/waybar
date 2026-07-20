@@ -1,0 +1,18 @@
+@import "tokens/audio.css";
+@import "tokens/bluetooth.css";
+@import "tokens/clock.css";
+@import "tokens/connections.css";
+@import "tokens/system.css";
+
+* {
+    margin: 2;
+    padding: 0;
+    min-height: 0;
+    border: seashell;
+    border-radius: 20;
+    font-family: "JetBrainsMono Nerd Font";font-size: 20px;
+}
+
+window#waybar {
+    background: transparent;
+}

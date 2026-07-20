@@ -1,0 +1,6 @@
+{
+  "bluetooth": {
+      "format": "",
+      "on-click": "kitty -e bluetui"
+  }
+}
