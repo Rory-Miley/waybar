@@ -1,75 +1,67 @@
 #workspaces {
-    background-color: #ffffff;
-    color: #000000;
     margin: 4px 5px;
     padding: 6px 16px;
-    margin: 0 4px;
+    background-color: transparent;
+    color: #FFFFFF;
 }
 
-/* If workspaces is the leftmost module, omit left margin */
-.modules-left > widget:first-child > #workspaces {
-    margin-left: 0;
+#workspaces button {
+    color: #FFFFFF; /* Forces all workspace buttons to be white */
 }
-
-/* If workspaces is the rightmost module, omit right margin */
-.modules-right > widget:last-child > #workspaces {
-    margin-right: 0;
-}
-
-@keyframes blink {
-    to {
-        background-color: #000000;
-        color:  #ffffff;
-    }
-}
-
 #cpu {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #2ecc71;
-    color: #000000;
+    background-color: transparent;
+    color: #FFFFFF;
 }
 
 #memory {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #9b59b6;
+    background-color: transparent;
+    color: #FFFFFF;
 }
 
 #disk {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #964B00;
+    background-color: transparent;
+    color: #FFFFFF;
 }
 
 #backlight {
     margin: 4px 5px;
     padding: 6px 16px;
+    min-width: 40px;
     background-color: #90b1b1;
 }
 
 #temperature {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #f0932b;
+    background-color: transparent;
+    color: #FFFFFF;
 }
 
 #temperature.critical {
     margin: 4px 5px;
     padding: 6px 16px;
     background-color: #eb4d4b;
+    color: #000000;
 }
 
 #idle_inhibitor {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #2d3436;
+    min-width: 40px;
+    background-color: transparent;
     color: #ecf0f1;
 }
 
 #idle_inhibitor.activated {
     margin: 4px 5px;
     padding: 6px 16px;
+    min-width: 40px;
     background-color: #ecf0f1;
     color: #2d3436;
 }
@@ -77,6 +69,6 @@
 #power {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #ecf0f1;
-    color: #2d3436;
+    background-color: transparent;
+    color: #FFFFFF;
 }

@@ -2,7 +2,7 @@
   "clock": {
       "interval": 60,
       "timezone": "America/New_York",
-      "format": "{:%A, %d %B, 1%Y}",
+      "format": "{:%A, %d %B, HE 1%Y}",
       "format-alt": "{:%H:%M}",
   }
 }

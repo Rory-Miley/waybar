@@ -11,9 +11,11 @@
     ],
     "modules-left": [
         "hyprland/workspaces",
-        "pulseaudio",
+        "wireplumber",
+        "pulseaudio/slider",
         "bluetooth",
         "network",
+        "backlight"
     ],
     "modules-center": [
         "clock"

@@ -1,11 +1,15 @@
 #network {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #2980b9;
+    background-color: transparent;
+    color: #FFFFFF;
+    min-width: 300px;
 }
 
 #network.disconnected {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #f53c3c;
+    background-color: transparent;
+    color: #FFFFFF;
+    min-width: 300px;
 }

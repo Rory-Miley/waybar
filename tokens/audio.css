@@ -1,28 +1,35 @@
-#pulseaudio {
-    margin: 4px 5px;
-    padding: 6px 16px;
-    background-color: #f1c40f;
-    color: #000000;
-}
-
-#pulseaudio.muted {
-    margin: 4px 5px;
-    padding: 6px 16px;
-    background-color: #90b1b1;
-    color: #2a5c45;
-}
-
 #wireplumber {
     margin: 4px 5px;
     padding: 6px 16px;
-    background-color: #fff0f5;
-    color: #000000;
+    background-color: transparent;
+    color: #FFFFFF;
+    min-width: 150px;
 }
 
-#wireplumber.muted {
-    margin: 4px 5px;
-    padding: 6px 16px;
-    background-color: #f53c3c;
+#pulseaudio-slider {
+    background: transparent;
+    padding: 0px 5px;
+    min-width: 110px; /* Forces a strict lower bound on width */
+}
+
+#pulseaudio-slider trough {
+    min-height: 8px;
+    min-width: 90px; /* Locks the track width permanently without crashing on max-width */
+    border-radius: 10px;
+    background: rgba(100, 100, 100, 0.3);
+}
+
+#pulseaudio-slider highlight {
+    min-height: 8px;
+    border-radius: 10px;
+    background: rgba(200, 200, 200, 0.9);
+}
+
+#pulseaudio-slider slider {
+    min-height: 12px;
+    min-width: 12px;
+    background: white;
+    border-radius: 50%;
 }
 
 #custom-media {
@@ -43,10 +50,4 @@
     margin: 4px 5px;
     padding: 6px 16px;
     background-color: #ffa000;
-}
-
-#pulseaudio-slider {
-  margin: 4px 5px;
-  padding: 0 2px;
-  background-color: transparent;
 }

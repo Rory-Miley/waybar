@@ -8,16 +8,23 @@
     margin: 2px;
     padding: 0px;
     min-height: 0;
-    border: 2px solid rgba(30, 30, 30, 0.8);
-    border-radius: 20px;
-    font-family: "JetBrainsMono Nerd Font";font-size: 20px;
+    font-family: "JetBrainsMono Nerd Font Bold";
+    font-size: 20px;
+    text-shadow:
+            -1px -1px 0 #FFFF,
+             1px -1px 0 #FFFF,
+            -1px  1px 0 #FFFF,
+             1px  1px 0 #FFFF;
 }
 
 window#waybar {
     background: transparent;
+    border: none;
 }
-window#waybar > box > * {
-    border: 1px solid rgba(30, 30, 30, 0.8);
-    border-radius: 10px; /* Optional: rounds the corners slightly */
-    margin: 4px 2px;    /* Optional: adds spacing so borders don't touch */
+
+.modules-left widget > *,
+.modules-center widget > *,
+.modules-right widget > * {
+    border: 2px solid rgba(200, 200, 200, 0.9);
+    border-radius: 20px;
 }
