@@ -2,12 +2,10 @@
     margin: 4px 5px;
     padding: 6px 16px;
     background-color: #2980b9;
-    border-radius: 20px;
 }
 
 #network.disconnected {
     margin: 4px 5px;
     padding: 6px 16px;
     background-color: #f53c3c;
-    border-radius: 20px;
 }

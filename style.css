@@ -5,14 +5,19 @@
 @import "tokens/system.css";
 
 * {
-    margin: 2;
-    padding: 0;
+    margin: 2px;
+    padding: 0px;
     min-height: 0;
-    border: seashell;
-    border-radius: 20;
+    border: 2px solid rgba(30, 30, 30, 0.8);
+    border-radius: 20px;
     font-family: "JetBrainsMono Nerd Font";font-size: 20px;
 }
 
 window#waybar {
     background: transparent;
+}
+window#waybar > box > * {
+    border: 1px solid rgba(30, 30, 30, 0.8);
+    border-radius: 10px; /* Optional: rounds the corners slightly */
+    margin: 4px 2px;    /* Optional: adds spacing so borders don't touch */
 }

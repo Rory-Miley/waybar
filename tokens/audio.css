@@ -3,7 +3,6 @@
     padding: 6px 16px;
     background-color: #f1c40f;
     color: #000000;
-    border-radius: 20px;
 }
 
 #pulseaudio.muted {
@@ -11,7 +10,6 @@
     padding: 6px 16px;
     background-color: #90b1b1;
     color: #2a5c45;
-    border-radius: 20px;
 }
 
 #wireplumber {
@@ -19,14 +17,12 @@
     padding: 6px 16px;
     background-color: #fff0f5;
     color: #000000;
-    border-radius: 20px;
 }
 
 #wireplumber.muted {
     margin: 4px 5px;
     padding: 6px 16px;
     background-color: #f53c3c;
-    border-radius: 20px;
 }
 
 #custom-media {
@@ -35,26 +31,22 @@
     background-color: #66cc99;
     color: #2a5c45;
     min-width: 100px;
-    border-radius: 20px;
 }
 
 #custom-media.custom-spotify {
     margin: 4px 5px;
     padding: 6px 16px;
     background-color: #66cc99;
-    border-radius: 20px;
 }
 
 #custom-media.custom-vlc {
     margin: 4px 5px;
     padding: 6px 16px;
     background-color: #ffa000;
-    border-radius: 20px;
 }
 
 #pulseaudio-slider {
   margin: 4px 5px;
   padding: 0 2px;
   background-color: transparent;
-  border-radius: 20px;
 }
